@@ -1,0 +1,1 @@
+worker: python student_task_bot.py
